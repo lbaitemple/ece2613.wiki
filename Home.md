@@ -11,7 +11,7 @@ sudo apt-get install -y gtkwave
 
 Now, connect the drive
 ```
-ssh-keygen -t rsa -b 4096 -C "lbai@temple.edu"
+ssh-keygen -t rsa -b 4096 -C "lbai@ece-000.eng.temple.edu"
 ssh-copy-id lbai@ece-000.eng.temple.edu
 ```
 
