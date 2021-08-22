@@ -2,17 +2,17 @@ Welcome to the 2613_2021s wiki!
 
 ```
 sudo apt update && sudo apt upgrade -y
+rm -rf var/lib/dpkg/lock*
 sudo dpkg --configure -a
 sudo apt update && sudo apt upgrade -y
-sudo apt install sshfs
-sudo apt-get install -y gtkwave
+sudo apt install sshfs gtkwave -y
 
 ```
 
 Now, connect the drive
 ```
-ssh-keygen -t rsa -b 4096 -C "lbai@ece-000.eng.temple.edu"
-ssh-copy-id lbai@ece-000.eng.temple.edu
+ssh-keygen -t rsa -b 4096 -C "lbai_student@ece-000.eng.temple.edu"
+ssh-copy-id lbai_student@ece-000.eng.temple.edu
 ```
 
 ```
