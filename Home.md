@@ -16,8 +16,8 @@ ssh-copy-id lbai_student@ece-000.eng.temple.edu
 ```
 
 ```
-mkdir 2613_2021s
-sshfs lbai@ece-000.eng.temple.edu:/home/lbai/environment/2613_2021s /home/ubuntu/environment/2613_2021s
+mkdir ece2613
+echo "sshfs lbai_student@ece-000.eng.temple.edu:/home/lbai_student/environment/ece2613 /home/ubuntu/environment/ece2613" >> ~/.bashrc
 ```
 
 reference:
